@@ -1,0 +1,245 @@
+/* Generella stilar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-bottom: 100px; /* Justera baserat på sidfotens höjd */
+}
+
+/* Rubriker */
+h1 {
+    color: #00b4d8;
+    border-bottom: 3px solid #00b4d8;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+h2 {
+    color: #48cae4;
+    margin-top: 25px;
+    font-size: 1.8em;
+}
+
+/* Formulär */
+form {
+    background: #2d2d2d;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+    margin: 20px 0;
+    max-width: 600px;
+    border: 1px solid #404040;
+}
+
+/* Etiketter */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    color: #caf0f8;
+    font-weight: 500;
+}
+
+/* Inmatningsfält */
+input[type="text"], 
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    border: 2px solid #404040;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #333;
+    color: #e0e0e0;
+    transition: border-color 0.3s ease;
+}
+
+/* Fokuserade inmatningsfält */
+input[type="text"]:focus, 
+input[type="number"]:focus {
+    border-color: #00b4d8;
+    outline: none;
+    background-color: #404040;
+}
+
+/* Knappar */
+input[type="submit"] {
+    background-color: #00b4d8;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover-effekt för knappar */
+input[type="submit"]:hover {
+    background-color: #0096c7;
+}
+
+/* Stilar för förformaterad text (för array-utskrifter) */
+pre {
+    background: #2d2d2d;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #00b4d8;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    overflow-x: auto;
+    color: #90e0ef;
+}
+
+/* Länkar */
+a {
+    color: #48cae4;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Hover-effekt för länkar */
+a:hover {
+    color: #90e0ef;
+    text-decoration: underline;
+}
+
+/* Sidfot */
+footer {
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #121212;
+    color: #e0e0e0;
+    border-top: 3px solid #00b4d8;
+    font-size: 0.9em;
+}
+
+/* Stycken för utdata */
+p {
+    margin: 10px 0;
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+/* Responsiv design */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    form {
+        padding: 15px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
+}
+
+/* Stilar för serverinformation */
+.server-info {
+    background: #2d2d2d;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+    margin: 20px 0;
+    border: 1px solid #404040;
+}
+
+/* Stilar för resultatvisning */
+.results {
+    background: #2d2d2d;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+    margin: 20px 0;
+    border: 1px solid #404040;
+}
+
+/* Lyckade meddelanden */
+.success {
+    background-color: #1b4332;
+    color: #95d5b2;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+    border: 1px solid #2d6a4f;
+}
+
+/* Felmeddelanden */
+.error {
+    background-color: #3d1f2b;
+    color: #e5989b;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 10px 0;
+    border: 1px solid #6e2e3f;
+}
+
+/* Meny */
+.main-menu {
+    background: #2d2d2d;
+    padding: 15px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+}
+
+.main-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.main-menu li {
+    margin: 0;
+}
+
+.main-menu a {
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.main-menu a:hover {
+    background-color: #00b4d8;
+    color: white;
+    text-decoration: none;
+}
+
+/* Responsiv meny */
+@media (max-width: 768px) {
+    .main-menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .main-menu li {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .main-menu a {
+        display: block;
+        padding: 12px;
+    }
+} 

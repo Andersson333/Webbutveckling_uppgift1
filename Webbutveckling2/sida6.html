@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Sida 6 - Formulär</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="main-menu">
+        <ul>
+            <li><a href="sida1.php">Stränghantering</a></li>
+            <li><a href="sida2.php">Arrayer</a></li>
+            <li><a href="sida3.php">Loopar och Villkor</a></li>
+            <li><a href="sida4.php">Funktioner</a></li>
+            <li><a href="sida5.php">Servervariabler</a></li>
+            <li><a href="sida6.html">Formulär</a></li>
+            <li><a href="sida6.php">Formulärresultat</a></li>
+        </ul>
+    </nav>
+    
+    <h1>Formulär med GET och POST</h1>
+    <p>Denna sida demonstrerar hur man kan skicka data med både GET och POST metoder.</p>
+
+    <h2>Formulär med GET</h2>
+    <form action="sida6.php" method="get">
+        <label for="name_get">Namn:</label><br>
+        <input type="text" id="name_get" name="name"><br>
+        <label for="phone_get">Telefon:</label><br>
+        <input type="text" id="phone_get" name="phone"><br>
+        <input type="submit" value="Skicka med GET">
+    </form>
+
+    <h2>Formulär med POST</h2>
+    <form action="sida6.php" method="post">
+        <label for="name_post">Namn:</label><br>
+        <input type="text" id="name_post" name="name"><br>
+        <label for="phone_post">Telefon:</label><br>
+        <input type="text" id="phone_post" name="phone"><br>
+        <input type="submit" value="Skicka med POST">
+    </form>
+
+    <footer>
+        Luleå tekniska universitet | Webbutveckling II - Skriptspråk och databaser | ifiane-1 | 2025
+    </footer>
+</body>
+</html> 
